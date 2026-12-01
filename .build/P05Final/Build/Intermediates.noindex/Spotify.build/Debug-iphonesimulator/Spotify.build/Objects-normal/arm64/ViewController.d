@@ -1,0 +1,28 @@
+dependencies: \
+  /Users/luzi/Desktop/Spotify/Spotify/App/Root/Controllers/ViewController.m \
+  /Users/luzi/Desktop/Spotify/Spotify/App/Root/Controllers/ViewController.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/UIKit.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Auth/Coordinators/SpotifyAuthCoordinator.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Models/Catalog/SpotifyCatalog.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Models/Common/SpotifyTrack.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/AccountLibrary/Controllers/SpotifyAccountLibraryViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/AccountLibrary/Views/SpotifyAccountLibraryView.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/AccountSettings/Controllers/SpotifyAccountSettingsViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Home/Controllers/SpotifyHomeViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Home/Views/SpotifyHomeView.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Library/Controllers/SpotifyLibraryViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Library/Views/SpotifyLibraryView.h \
+  /Users/luzi/Desktop/Spotify/Spotify/App/Configuration/SpotifyLaunchConfiguration.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Lyrics/Controllers/SpotifyLyricsViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Player/Components/SpotifyMiniPlayerView.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Player/Controllers/SpotifyNowPlayingViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Player/Services/SpotifyPlaybackManager.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/PlaylistDetail/Controllers/SpotifyPlaylistDetailViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Profile/Controllers/SpotifyProfileDrawerViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Queue/Controllers/SpotifyQueueViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Search/Controllers/SpotifySearchViewController.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Features/Search/Views/SpotifySearchView.h \
+  /Users/luzi/Desktop/Spotify/Spotify/App/Root/Components/SpotifyTabBarView.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Shared/Theme/SpotifyTheme.h \
+  /Users/luzi/Desktop/Spotify/Spotify/Shared/Utilities/SpotifyToastPresenter.h

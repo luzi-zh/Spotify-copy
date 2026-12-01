@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>4EC25FFF-2346-4E4A-BF07-D05D21F73E79</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>4EC25FFF-2346-4E4A-BF07-D05D21F73E79.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>Spotify project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Spotify</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>timeStartedRecording</key>
+			<real>817307178.46782398</real>
+			<key>timeStoppedRecording</key>
+			<real>817307198.31143796</real>
+			<key>title</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>uniqueIdentifier</key>
+			<string>4EC25FFF-2346-4E4A-BF07-D05D21F73E79</string>
+		</dict>
+		<key>ACBD692F-3B6B-4CCC-BB1F-DEE4BC3BB35A</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>ACBD692F-3B6B-4CCC-BB1F-DEE4BC3BB35A.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>Spotify project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Spotify</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>timeStartedRecording</key>
+			<real>817307254.27269101</real>
+			<key>timeStoppedRecording</key>
+			<real>817307258.092085</real>
+			<key>title</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>uniqueIdentifier</key>
+			<string>ACBD692F-3B6B-4CCC-BB1F-DEE4BC3BB35A</string>
+		</dict>
+		<key>D0D48402-D137-4D5B-B466-5D42416B7A39</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>D0D48402-D137-4D5B-B466-5D42416B7A39.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>Spotify project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Spotify</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>timeStartedRecording</key>
+			<real>817307396.92827904</real>
+			<key>timeStoppedRecording</key>
+			<real>817307401.70505595</real>
+			<key>title</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>uniqueIdentifier</key>
+			<string>D0D48402-D137-4D5B-B466-5D42416B7A39</string>
+		</dict>
+		<key>E1C2398E-DB26-42D7-B758-C0523B7C3062</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>E1C2398E-DB26-42D7-B758-C0523B7C3062.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>Spotify project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Spotify</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>timeStartedRecording</key>
+			<real>817307293.73018706</real>
+			<key>timeStoppedRecording</key>
+			<real>817307298.55531204</real>
+			<key>title</key>
+			<string>Testing workspace Spotify with scheme Spotify</string>
+			<key>uniqueIdentifier</key>
+			<string>E1C2398E-DB26-42D7-B758-C0523B7C3062</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

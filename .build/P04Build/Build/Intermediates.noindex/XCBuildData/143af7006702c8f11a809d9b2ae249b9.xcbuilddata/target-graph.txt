@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'Spotify' in project 'Spotify'
+➜ Implicit dependency on target 'Pods-Spotify' in project 'Pods' via file 'libPods-Spotify.a' in build phase 'Link Binary'
+➜ Implicit dependency on target 'Masonry' in project 'Pods' via options '-lMasonry' in build setting 'OTHER_LDFLAGS'
+Target 'Pods-Spotify' in project 'Pods'
+➜ Explicit dependency on target 'Masonry' in project 'Pods'
+Target 'Masonry' in project 'Pods' (no dependencies)

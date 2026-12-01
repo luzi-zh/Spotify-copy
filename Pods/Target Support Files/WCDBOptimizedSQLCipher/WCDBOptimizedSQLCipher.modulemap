@@ -1,0 +1,6 @@
+module sqlcipher {
+  umbrella header "WCDBOptimizedSQLCipher-umbrella.h"
+
+  export *
+  module * { export * }
+}
